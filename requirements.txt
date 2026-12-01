@@ -5,4 +5,5 @@ langchain-openai
 # beautifulsoup4
 # pypdf
 # pdfplumber
+# psycopg2
 sqlite-vec
