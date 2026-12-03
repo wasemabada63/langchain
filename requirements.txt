@@ -7,3 +7,4 @@ langchain-openai
 # pdfplumber
 # psycopg2
 sqlite-vec
+langgraph
